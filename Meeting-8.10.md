@@ -1,3 +1,18 @@
+* **Dátum:** 08.10.2024
+* **Účastníci:** Adam Zeman, Adelina Ivantaeva, Bohdan Pasichnyk	
+
+## Agenda
+* rozdelenie rolí
+* rozbor požiadaviek
+* návrh systému
+
+## Výsledky stretnutia
+* 
+
+## Plán na ďalšie stretnutie
+
+
+
 Cieľ: 
     Rozdelenie rolí, rozbor požiadaviek a návrh systému
 Plán:
