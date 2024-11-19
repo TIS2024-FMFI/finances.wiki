@@ -4,3 +4,4 @@
 * [Meeting 26.10](https://github.com/TIS2024-FMFI/finances/wiki/4.-Meeting-26.10)
 * [Meeting 31.10](https://github.com/TIS2024-FMFI/finances/wiki/5.-Meeting-31.10)
 * [Meeting 5.11](https://github.com/TIS2024-FMFI/finances/wiki/6.-Meeting-5.11)
+* [Meeting 14.11](https://github.com/TIS2024-FMFI/finances/wiki/7.-Meeting-14.11)
